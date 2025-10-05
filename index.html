@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>VibeFlix</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<header class="site-header">
+			<h1 id="header-title">VibeFlix</h1>
+		</header>
+
+		<main class="container">
+			<section class="search-area">
+				<label for="search-input" class="visually-hidden">Rechercher des films</label>
+				<input id="search-input" type="search" placeholder="Rechercher des films..." />
+				<button id="search-button" aria-label="Rechercher">🔍</button>
+			</section>
+
+			<section id="movies-grid" class="movies-grid" aria-live="polite">
+				<!-- Les cartes de films seront injectées par script.js -->
+			</section>
+		</main>
+
+		<script src="script.js"></script>
+	</body>
+</html>
